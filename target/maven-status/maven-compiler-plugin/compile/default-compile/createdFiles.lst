@@ -1,0 +1,5 @@
+com\example\orders\quote\QuoteController.class
+com\example\orders\quote\LineItem.class
+com\example\orders\quote\Quote.class
+com\example\orders\quote\QuoteService.class
+com\example\orders\OrdersApplication.class

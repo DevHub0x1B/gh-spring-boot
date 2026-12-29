@@ -1,0 +1,31 @@
+name: ci-workflow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    name: verify-code
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "verify code..."
+
+  unit-test:
+    needs: compile
+    name: run-tests
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "run unit tests..."
+
+  build:
+    needs: unit-test
+    name: build-code
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "build source code..."

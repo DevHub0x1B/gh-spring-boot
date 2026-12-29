@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="9.3">
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\main\java\com\example\orders\OrdersApplication.java">
+</file>
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\main\java\com\example\orders\quote\LineItem.java">
+</file>
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\main\java\com\example\orders\quote\Quote.java">
+</file>
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\main\java\com\example\orders\quote\QuoteController.java">
+</file>
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\main\java\com\example\orders\quote\QuoteService.java">
+</file>
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\test\java\com\example\orders\quote\QuoteApiIT.java">
+</file>
+<file name="C:\Users\MohGyver\IdeaProjects\orders-service\src\test\java\com\example\orders\quote\QuoteServiceTest.java">
+</file>
+</checkstyle>
